@@ -1,0 +1,7 @@
+label,gap_cm,particle_mass_kg,restitution,fill_ratio,speed_kmh,damper_on,rms_after_bump_ms2,peak_ms2,settle_time_s,speed_at_bump_kmh
+worn_shocks_25kg,3.00,25.0,0.60,0.60,20,0,0.511,4.345,0.350,19.8
+worn_shocks_25kg,3.00,25.0,0.60,0.60,20,1,0.451,3.871,0.433,19.9
+worn_shocks_25kg,3.00,25.0,0.60,0.60,40,0,0.537,5.518,0.317,43.1
+worn_shocks_25kg,3.00,25.0,0.60,0.60,40,1,0.350,4.827,0.167,43.3
+worn_shocks_25kg,3.00,25.0,0.60,0.60,60,0,0.350,3.247,0.617,63.3
+worn_shocks_25kg,3.00,25.0,0.60,0.60,60,1,0.636,8.602,0.267,63.4

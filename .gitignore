@@ -1,0 +1,28 @@
+# Unreal Engine — generated folders (rebuilt automatically, never commit)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Local tool config / Python cache
+.mcp.json
+__pycache__/
+*.pyc
+
+# Packaged builds (upload as GitHub Releases instead)
+Packaged/
+*.zip

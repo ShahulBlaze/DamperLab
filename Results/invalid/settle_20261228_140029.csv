@@ -1,0 +1,7 @@
+label,gap_cm,particle_mass_kg,restitution,fill_ratio,speed_kmh,damper_on,rms_after_bump_ms2,peak_ms2,settle_time_s,speed_at_bump_kmh
+soft_shocks_25kg,3.00,25.0,0.60,0.60,20,0,0.563,3.924,1.483,18.9
+soft_shocks_25kg,3.00,25.0,0.60,0.60,20,1,0.456,3.514,0.667,19.2
+soft_shocks_25kg,3.00,25.0,0.60,0.60,40,0,0.622,4.337,1.483,18.8
+soft_shocks_25kg,3.00,25.0,0.60,0.60,40,1,0.545,3.937,1.100,18.8
+soft_shocks_25kg,3.00,25.0,0.60,0.60,60,0,0.571,4.079,1.450,18.9
+soft_shocks_25kg,3.00,25.0,0.60,0.60,60,1,0.534,4.181,1.100,18.9
